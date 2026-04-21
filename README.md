@@ -2,6 +2,10 @@
 
 A secure, scalable REST API built with **Spring Boot 3**, featuring JWT authentication, Role-Based Access Control (RBAC), and full CRUD for task management.
 
+## Live Repositories
+- Backend: https://github.com/Diksha238/primetrade-backend
+- Frontend: https://github.com/Diksha238/primetrade-ui
+
 ---
 
 ## Tech Stack
